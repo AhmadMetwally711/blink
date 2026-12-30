@@ -1,0 +1,14 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap");
+@import "tailwindcss";
+@import "@heroui/styles";
+
+@theme {
+  --color-main: #001f6b;
+  --font-sans: "Cairo", "Segoe UI", Tahoma, sans-serif;
+}
+@layer components {
+  .skeleton-line {
+    @apply h-3 rounded-lg bg-slate-100;
+  }
+}
